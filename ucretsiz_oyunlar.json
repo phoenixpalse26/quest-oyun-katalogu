@@ -1,0 +1,113 @@
+{
+  "bicim": 1,
+  "kontrol": "2026-12-16",
+  "oyunlar": [
+    {
+      "ad": "Gorilla Tag",
+      "tur": "Hareket",
+      "puan": 4.4,
+      "cok": true,
+      "aciklama": "Sadece kollarınla koşup tırmandığın goril yakalamaca. Quest'in en çok oynanan ücretsiz oyunu.",
+      "url": "https://www.meta.com/experiences/4979055762136823/"
+    },
+    {
+      "ad": "Animal Company",
+      "tur": "Hayatta kalma",
+      "puan": 4.8,
+      "cok": true,
+      "aciklama": "Arkadaşlarınla canavarlı bölgelere girip ganimet topladığın ortak hayatta kalma oyunu. 6'ya 6 arena modu da var.",
+      "url": "https://www.meta.com/experiences/7190422614401072/"
+    },
+    {
+      "ad": "Yeeps",
+      "tur": "Hareket",
+      "puan": 4.8,
+      "cok": true,
+      "aciklama": "Gorilla Tag tarzı kol hareketiyle saklambaç, aletler ve üs inşası.",
+      "url": "https://www.meta.com/experiences/7276525889052788/"
+    },
+    {
+      "ad": "POPULATION: ONE",
+      "tur": "Nişancı",
+      "puan": 4.3,
+      "cok": true,
+      "aciklama": "Tırmanıp süzülebildiğin battle royale. Sandbox modunda kendi haritalarını da oynarsın.",
+      "url": "https://www.meta.com/experiences/2564158073609422/"
+    },
+    {
+      "ad": "Gun Raiders",
+      "tur": "Nişancı",
+      "puan": 4.2,
+      "cok": true,
+      "aciklama": "Deathmatch'ten battle royale'e kadar birçok modu olan hızlı çok oyunculu nişancı.",
+      "url": "https://www.meta.com/experiences/3982869578392875/"
+    },
+    {
+      "ad": "Hyper Dash",
+      "tur": "Nişancı",
+      "puan": 4.5,
+      "cok": true,
+      "aciklama": "Atılma, kayma ve ray üstünde süzülmeyle oynanan takım nişancısı. Bayrak kapma, bölge kontrolü ve daha fazlası.",
+      "not": "Bazı oyuncular kapanacağını yazıyor; mağaza sayfasında güncel durumuna bak.",
+      "url": "https://www.meta.com/experiences/3070239359662935/"
+    },
+    {
+      "ad": "Super Rumble",
+      "tur": "Nişancı",
+      "puan": 0,
+      "cok": true,
+      "aciklama": "2-6 kişilik, 5 dakikalık herkes-herkese nişancı maçları. Meta Horizon Worlds içinde oynanır.",
+      "not": "Ayrı bir oyun değil; Horizon Worlds içinden açılır.",
+      "url": "https://horizon.meta.com/world/10230277629074528/"
+    },
+    {
+      "ad": "Ultimechs",
+      "tur": "Spor",
+      "puan": 4.2,
+      "cok": true,
+      "aciklama": "Roket yumruklu robotlarla oynanan futbol. Robotunu kendin özelleştirirsin.",
+      "url": "https://www.meta.com/experiences/5118731164870081/"
+    },
+    {
+      "ad": "Cards & Tankards",
+      "tur": "Kart & Masa",
+      "puan": 4.4,
+      "cok": true,
+      "aciklama": "Fantastik bir handa koleksiyon kart oyunu. İçinde satranç ve dama da var.",
+      "url": "https://www.meta.com/experiences/3073319699437112/"
+    },
+    {
+      "ad": "VRChat",
+      "tur": "Sosyal",
+      "puan": 3.6,
+      "cok": true,
+      "aciklama": "Oyuncuların yaptığı binlerce dünya: korku haritaları, oyun modları, buluşma yerleri.",
+      "not": "Açık odalarda yetişkin içerik ve taciz şikâyetleri var; özel oda ve engelleme araçlarını kullan.",
+      "url": "https://www.meta.com/experiences/1856672347794301/"
+    },
+    {
+      "ad": "Roblox",
+      "tur": "Sosyal",
+      "puan": 3.4,
+      "cok": true,
+      "aciklama": "Roblox'un VR destekli oyunları Quest'te. Telefon ya da PC'deki arkadaşlarınla da oynarsın.",
+      "url": "https://www.meta.com/experiences/5804350719675181/"
+    },
+    {
+      "ad": "First Encounters",
+      "tur": "Karma gerçeklik",
+      "puan": 4.2,
+      "cok": false,
+      "aciklama": "Odanın duvarlarını delen uzaylıları yakaladığın kısa karma gerçeklik oyunu. Quest 3 için yapıldı.",
+      "url": "https://www.meta.com/experiences/6236169136472090/"
+    },
+    {
+      "ad": "Bigscreen",
+      "tur": "Uygulama",
+      "puan": 3.8,
+      "cok": true,
+      "aciklama": "Sanal sinema: PC ekranını gözlüğe aktar, arkadaşlarınla film izle.",
+      "url": "https://www.meta.com/experiences/2497738113633933/"
+    }
+  ]
+}
