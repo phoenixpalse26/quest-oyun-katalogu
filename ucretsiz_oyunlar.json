@@ -120,6 +120,59 @@
       "aciklama": "Sanal sinema: PC ekranını gözlüğe aktar, arkadaşlarınla film izle.",
       "url": "https://www.meta.com/experiences/2497738113633933/",
       "kapak": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457550/header.jpg?t=1685670705"
+    },
+    {
+      "ad": "Gym Class",
+      "tur": "Spor",
+      "puan": 4.8,
+      "cok": true,
+      "aciklama": "Gerçekçi VR basketbol. Açık sahalarda başkalarıyla maç yapabilir ya da tek başına şut çalışabilirsin. Hem eğlenceli hem iyi bir egzersiz.",
+      "not": "Özel saha ve NBA/MLB paketleri ücretli; temel oyun ücretsiz.",
+      "url": "https://www.meta.com/experiences/3661420607275144/"
+    },
+    {
+      "ad": "GRAB",
+      "tur": "Hareket",
+      "puan": 4.8,
+      "cok": true,
+      "aciklama": "Tırmanma ve parkur oyunu: tutun, zıpla, salın ve lavlara düşmeden bitişe ulaş. Oyuncuların yaptığı yüz binlerce bölüm var.",
+      "url": "https://www.meta.com/experiences/4104088956355944/",
+      "kapak": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701130/e87ee58d41e6855ac270f8df2c5ed0f2ecbe7f70/header.jpg?t=1749288781"
+    },
+    {
+      "ad": "Blaston",
+      "tur": "Nişancı",
+      "puan": 4.4,
+      "cok": true,
+      "aciklama": "Birebir düello: rakibin mermilerinden eğilip kaçarken silahlarınla onu vur. Matrix tarzı, çok hareketli bir oyun.",
+      "url": "https://www.meta.com/experiences/2307085352735834/",
+      "kapak": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1427890/header.jpg?t=1681359966"
+    },
+    {
+      "ad": "Orion Drift",
+      "tur": "Spor",
+      "puan": 0,
+      "cok": true,
+      "aciklama": "Gorilla Tag'in yapımcılarından, yerçekimsiz bir uzay istasyonunda geçen takım sporu. Kollarınla itilerek uçuyorsun.",
+      "not": "Erken erişimde: oyun hâlâ geliştiriliyor.",
+      "url": "https://www.meta.com/experiences/7181769438517329/"
+    },
+    {
+      "ad": "Gods of Gravity",
+      "tur": "Strateji",
+      "puan": 4.4,
+      "cok": true,
+      "aciklama": "Uzayda gezegenleri ele geçirip gemi gönderdiğin hızlı bir strateji oyunu. Arkadaşlarınla ya da yapay zekâya karşı oynanır.",
+      "not": "Daha fazla harita içeren \"Ultra\" sürümü ayrıca satılıyor; temel oyun ücretsiz.",
+      "url": "https://www.meta.com/experiences/3919415921458774/"
+    },
+    {
+      "ad": "Bait!",
+      "tur": "Rahatlatıcı",
+      "puan": 4.0,
+      "cok": true,
+      "aciklama": "Sakin bir balık tutma oyunu. Farklı göllerde balık yakalar, arkadaşlarınla buluşma noktasında takılır, turnuvalara katılırsın.",
+      "url": "https://www.meta.com/experiences/967457083325115/"
     }
   ]
 }
