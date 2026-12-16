@@ -26,7 +26,8 @@
       "puan": 4.8,
       "cok": true,
       "aciklama": "Gorilla Tag tarzı kol hareketiyle saklambaç, aletler ve üs inşası.",
-      "url": "https://www.meta.com/experiences/7276525889052788/"
+      "url": "https://www.meta.com/experiences/7276525889052788/",
+      "kapak": "https://raw.githubusercontent.com/phoenixpalse26/quest-oyun-katalogu/main/kapaklar/yeeps.jpg"
     },
     {
       "ad": "POPULATION: ONE",
@@ -43,7 +44,8 @@
       "puan": 4.2,
       "cok": true,
       "aciklama": "Deathmatch'ten battle royale'e kadar birçok modu olan hızlı çok oyunculu nişancı.",
-      "url": "https://www.meta.com/experiences/3982869578392875/"
+      "url": "https://www.meta.com/experiences/3982869578392875/",
+      "kapak": "https://raw.githubusercontent.com/phoenixpalse26/quest-oyun-katalogu/main/kapaklar/gun-raiders.jpg"
     },
     {
       "ad": "Hyper Dash",
@@ -62,7 +64,8 @@
       "cok": true,
       "aciklama": "2-6 kişilik, 5 dakikalık herkes-herkese nişancı maçları. Meta Horizon Worlds içinde oynanır.",
       "not": "Ayrı bir oyun değil; Horizon Worlds içinden açılır.",
-      "url": "https://horizon.meta.com/world/10230277629074528/"
+      "url": "https://horizon.meta.com/world/10230277629074528/",
+      "kapak": "https://raw.githubusercontent.com/phoenixpalse26/quest-oyun-katalogu/main/kapaklar/super-rumble.jpg"
     },
     {
       "ad": "Ultimechs",
@@ -106,7 +109,8 @@
       "puan": 4.2,
       "cok": false,
       "aciklama": "Odanın duvarlarını delen uzaylıları yakaladığın kısa karma gerçeklik oyunu. Quest 3 için yapıldı.",
-      "url": "https://www.meta.com/experiences/6236169136472090/"
+      "url": "https://www.meta.com/experiences/6236169136472090/",
+      "kapak": "https://raw.githubusercontent.com/phoenixpalse26/quest-oyun-katalogu/main/kapaklar/first-encounters.jpg"
     },
     {
       "ad": "Bigscreen",

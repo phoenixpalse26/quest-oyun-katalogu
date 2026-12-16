@@ -43,7 +43,7 @@ python3 araclar/dogrula.py ucretsiz_oyunlar.json
 | `cok` | Çok oyunculu mu |
 | `aciklama` | Kısa Türkçe açıklama |
 | `not` | İsteğe bağlı uyarı (kapanma söylentisi, güvenlik vb.) |
-| `kapak` | İsteğe bağlı kapak resmi. Yalnızca oyunun Steam sayfasındaki resmi görsel (`https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/<id>/…/header.jpg`). Steam'de olmayan oyunlarda bu alan boş bırakılır ve uygulama baş harfleri gösterir |
+| `kapak` | İsteğe bağlı kapak resmi. Yalnızca oyunun Steam sayfasındaki resmi görsel (`https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/<id>/…/header.jpg`). Steam'de olmayan oyunlar için resim bu reponun `kapaklar/` klasörüne konur (616×353 JPEG) ve adresi `https://raw.githubusercontent.com/phoenixpalse26/quest-oyun-katalogu/main/kapaklar/<ad>.jpg` olur. Resim değişirse dosya adı da değişmeli, yoksa uygulama eski resmi önbellekten göstermeye devam eder. Kapak yoksa uygulama baş harfleri gösterir |
 | `url` | Yalnızca `https://www.meta.com/experiences/<id>/` ya da `https://horizon.meta.com/world/<id>/` |
 
 Uygulama da `url` ve `kapak` alanlarını aynı kurala göre denetler. Başka bir `url` gelirse o oyunu, başka bir `kapak` gelirse resmi göstermez.

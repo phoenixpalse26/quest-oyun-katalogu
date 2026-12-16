@@ -6,6 +6,7 @@ uygulamada boş ekrana yol açar. Bu kontrol, hatalı bir güncellemenin
 main dalına girmesini engeller.
 """
 import json
+import os
 import re
 import sys
 
@@ -17,7 +18,11 @@ KAPAK = re.compile(
     r"^https://shared\.akamai\.steamstatic\.com/store_item_assets/steam/apps/\d+/"
     r"([0-9a-f]{40}/)?(header|capsule_616x353|library_600x900)\.jpg(\?t=\d+)?$"
 )
+KAPAK_REPO = re.compile(
+    r"^https://raw\.githubusercontent\.com/phoenixpalse26/quest-oyun-katalogu/main/kapaklar/[a-z0-9-]+\.jpg$"
+)
 TARIH = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def dogrula(yol):
@@ -45,8 +50,14 @@ def dogrula(yol):
         url = o.get("url", "")
         if not any(p.match(url) for p in IZINLI):
             hatalar.append(f"{yer}: url yalnızca resmi Meta mağazası ya da Horizon sayfası olabilir: {url}")
-        if "kapak" in o and not KAPAK.match(str(o["kapak"])):
-            hatalar.append(f"{yer}: kapak yalnızca Steam'in resmi görsel sunucusundan olabilir: {o['kapak']}")
+        if "kapak" in o:
+            k = str(o["kapak"])
+            if KAPAK_REPO.match(k):
+                dosya = k.rsplit("/", 1)[1]
+                if not os.path.isfile(os.path.join(KOK, "kapaklar", dosya)):
+                    hatalar.append(f"{yer}: kapaklar/{dosya} dosyası repoda yok")
+            elif not KAPAK.match(k):
+                hatalar.append(f"{yer}: kapak Steam'in görsel sunucusundan ya da bu reponun kapaklar/ klasöründen olmalı: {k}")
         puan = o.get("puan", 0)
         if not isinstance(puan, (int, float)) or not (0 <= puan <= 5):
             hatalar.append(f"{yer}: 'puan' 0-5 arasında olmalı")
