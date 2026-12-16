@@ -13,6 +13,10 @@ IZINLI = (
     re.compile(r"^https://www\.meta\.com/experiences/\d+/$"),
     re.compile(r"^https://horizon\.meta\.com/world/\d+/$"),
 )
+KAPAK = re.compile(
+    r"^https://shared\.akamai\.steamstatic\.com/store_item_assets/steam/apps/\d+/"
+    r"([0-9a-f]{40}/)?(header|capsule_616x353|library_600x900)\.jpg(\?t=\d+)?$"
+)
 TARIH = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
@@ -41,6 +45,8 @@ def dogrula(yol):
         url = o.get("url", "")
         if not any(p.match(url) for p in IZINLI):
             hatalar.append(f"{yer}: url yalnızca resmi Meta mağazası ya da Horizon sayfası olabilir: {url}")
+        if "kapak" in o and not KAPAK.match(str(o["kapak"])):
+            hatalar.append(f"{yer}: kapak yalnızca Steam'in resmi görsel sunucusundan olabilir: {o['kapak']}")
         puan = o.get("puan", 0)
         if not isinstance(puan, (int, float)) or not (0 <= puan <= 5):
             hatalar.append(f"{yer}: 'puan' 0-5 arasında olmalı")

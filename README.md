@@ -28,7 +28,8 @@ python3 araclar/dogrula.py ucretsiz_oyunlar.json
       "cok": true,
       "aciklama": "Kısa Türkçe açıklama (en fazla 300 karakter).",
       "not": "İsteğe bağlı uyarı",
-      "url": "https://www.meta.com/experiences/4979055762136823/"
+      "url": "https://www.meta.com/experiences/4979055762136823/",
+      "kapak": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1533390/header.jpg"
     }
   ]
 }
@@ -42,6 +43,7 @@ python3 araclar/dogrula.py ucretsiz_oyunlar.json
 | `cok` | Çok oyunculu mu |
 | `aciklama` | Kısa Türkçe açıklama |
 | `not` | İsteğe bağlı uyarı (kapanma söylentisi, güvenlik vb.) |
+| `kapak` | İsteğe bağlı kapak resmi. Yalnızca oyunun Steam sayfasındaki resmi görsel (`https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/<id>/…/header.jpg`). Steam'de olmayan oyunlarda bu alan boş bırakılır ve uygulama baş harfleri gösterir |
 | `url` | Yalnızca `https://www.meta.com/experiences/<id>/` ya da `https://horizon.meta.com/world/<id>/` |
 
-Uygulama da `url` alanını aynı kurala göre denetler. Başka bir adres gelirse o oyunu göstermez.
+Uygulama da `url` ve `kapak` alanlarını aynı kurala göre denetler. Başka bir `url` gelirse o oyunu, başka bir `kapak` gelirse resmi göstermez.
