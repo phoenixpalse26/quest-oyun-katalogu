@@ -47,3 +47,7 @@ python3 araclar/dogrula.py ucretsiz_oyunlar.json
 | `url` | Yalnızca `https://www.meta.com/experiences/<id>/` ya da `https://horizon.meta.com/world/<id>/` |
 
 Uygulama da `url` ve `kapak` alanlarını aynı kurala göre denetler. Başka bir `url` gelirse o oyunu, başka bir `kapak` gelirse resmi göstermez.
+
+## Quest Kitaplık kısayolu
+
+`kisayol/` klasöründeki sayfa, Quest'te Meta Tarayıcı ile açılıp Kitaplık'a kısayol olarak eklenmek için var: APK Yükleyici'yi "Bilinmeyen kaynaklar"a girmeden açar. Sayfa GitHub Pages ile `https://phoenixpalse26.github.io/quest-oyun-katalogu/kisayol/` adresinde yayınlanır (Ayarlar → Pages → Branch: `main`, klasör: `/ (root)`). Düğmeler `apkyukleyici://ac/katalog` ve `apkyukleyici://ac/apklar` adreslerini açar; bunları APK Yükleyici 0.6 ve sonrası tanır.
